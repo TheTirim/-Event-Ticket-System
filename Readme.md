@@ -34,6 +34,11 @@ App bauen:
 ```bash
 ./gradlew assembleDebug
 ```
+## Dokumentation
+
+Zusätzlich enthält das Repository ein technisches Fachkonzept, das den aktuellen Backend-Ist-Zustand, fachliche Regeln, Persistenz, API-Verhalten und Abweichungen zu früheren Konzeptständen dokumentiert.
+
+Siehe: `server_backend_fachkonzept.md`
 
 ### ⚠️ Einschränkungen
 - Backend erforderlich (kein Offline-Modus)  
@@ -77,6 +82,11 @@ Build app:
 ```bash
 ./gradlew assembleDebug
 ```
+## Documentation
+
+This repository also includes a technical domain document describing the current backend state, implemented rules, data model, API behavior, and deviations from earlier concept versions.
+
+See: `server_backend_fachkonzept.md`
 
 ### ⚠️ Limitations
 - Requires running backend (no offline mode)  
